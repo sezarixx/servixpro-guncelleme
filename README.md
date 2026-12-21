@@ -1,4 +1,6 @@
-# ServixPro
+<p align="center"><img src="logo.png" width="128" alt="ServixPro"></p>
+
+<h1 align="center">ServixPro</h1>
 
 Teknik servisler için servis takip programı: servis fişleri, müşteriler, cihazlar, termal fiş ve etiket yazdırma,
 telefondan barkodla seri no okuma. Tek bilgisayara kurulur; aynı ağdaki diğer bilgisayar ve telefonlar tarayıcıdan bağlanır.
