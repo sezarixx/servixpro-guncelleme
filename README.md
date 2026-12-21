@@ -21,4 +21,4 @@ Ayrıntılı kullanım: paketin içindeki `BENIOKU.txt`.
   `ServixPro-<sürüm>-Guncelleme.zip` dosyasını indirip içindeki `guncelle.bat` dosyasını çalıştırın.
 
 ## İletişim
-Kurulum, lisans ve destek: **Techprint35** · 0540 535 94 35 · info@techprint35.com
+Kurulum, lisans ve destek: **TECHPRINT35 TONER KIRTASİYE BİLGİSAYAR İTHALAT İHRACAT SAN. VE TİC. LTD. ŞTİ.** · 0540 535 94 35 · info@techprint35.com
